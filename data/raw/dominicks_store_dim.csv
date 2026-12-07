@@ -1,0 +1,5 @@
+store,city_tier,store_size_sqft,price_zone
+8,urban,42000,medium
+12,suburban,58000,low
+52,urban,36000,high
+98,suburban,64000,medium

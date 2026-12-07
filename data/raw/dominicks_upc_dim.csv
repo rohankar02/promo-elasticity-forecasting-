@@ -1,0 +1,13 @@
+upc,category,brand,size_oz,base_price
+3800010001,analgesics,Tylenol,12,4.94
+3800010002,analgesics,Advil,16,5.49
+3800010003,analgesics,Bayer,20,6.04
+3800010101,beer,Miller,12,8.99
+3800010102,beer,Budweiser,16,9.99
+3800010103,beer,Coors,20,10.99
+3800010201,cereals,Cheerios,12,3.41
+3800010202,cereals,FrostedFlakes,16,3.79
+3800010203,cereals,SpecialK,20,4.17
+3800010301,soft_drinks,CocaCola,12,2.69
+3800010302,soft_drinks,Pepsi,16,2.99
+3800010303,soft_drinks,Sprite,20,3.29
