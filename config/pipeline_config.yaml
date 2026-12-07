@@ -1,0 +1,28 @@
+data:
+  backend: "local" # "local" or "databricks"
+  raw_scanner_path: "data/raw/dominicks_scanner_sample.csv"
+  upc_dim_path: "data/raw/dominicks_upc_dim.csv"
+  store_dim_path: "data/raw/dominicks_store_dim.csv"
+  unity_catalog:
+    catalog: "workspace"
+    schema: "retail_mmm_dev"
+    volume_path: "/Volumes/workspace/retail_mmm_dev/raw_scanner"
+
+backtest:
+  n_folds: 4
+  horizon_weeks: 8
+  seasonal_lag: 52
+
+models:
+  lightgbm:
+    n_estimators: 250
+    learning_rate: 0.05
+    num_leaves: 31
+    min_child_samples: 15
+    subsample: 0.85
+    colsample_bytree: 0.85
+    random_state: 42
+
+tracking:
+  experiment_name: "retail-promo-elasticity-forecasting"
+  tracking_uri: "sqlite:///mlflow.db"

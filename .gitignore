@@ -6,5 +6,6 @@ __pycache__/
 .ruff_cache/
 mlruns/
 mlartifacts/
+mlflow.db
 outputs/*.png
 .DS_Store
