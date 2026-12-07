@@ -1,0 +1,13 @@
+category,model,wape,bias
+analgesics,seasonal_naive,0.3312,-0.0047
+analgesics,loglog_ols,0.0901,0.0013
+analgesics,global_lightgbm,0.1098,0.0177
+beer,seasonal_naive,0.5582,-0.0228
+beer,loglog_ols,0.0948,0.0184
+beer,global_lightgbm,0.1341,0.0489
+cereals,seasonal_naive,0.4324,-0.0239
+cereals,loglog_ols,0.0905,-0.0046
+cereals,global_lightgbm,0.1156,0.0207
+soft_drinks,seasonal_naive,0.6139,0.021
+soft_drinks,loglog_ols,0.0998,0.008
+soft_drinks,global_lightgbm,0.1369,0.0302

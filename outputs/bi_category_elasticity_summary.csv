@@ -1,0 +1,5 @@
+category,n_obs,price_elasticity,elasticity_se,elasticity_p_value,promo_log_coeff,promo_se,promo_uplift_pct,r2
+analgesics,1392,-0.8615,0.0674,0.0,0.3406,0.0149,40.57,0.8993
+beer,1392,-1.7417,0.0674,0.0,0.6258,0.0143,86.97,0.9561
+cereals,1392,-1.367,0.0699,0.0,0.4753,0.0152,60.86,0.9395
+soft_drinks,1392,-2.0767,0.0657,0.0,0.7249,0.0146,106.44,0.9641

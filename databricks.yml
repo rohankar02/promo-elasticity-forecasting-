@@ -1,0 +1,32 @@
+bundle:
+  name: retail-promo-elasticity-forecasting
+
+workspace:
+  host: https://dbc-free-edition.cloud.databricks.com
+
+resources:
+  jobs:
+    weekly_elasticity_forecast_job:
+      name: "Weekly Promo Elasticity & Demand Forecast"
+      schedule:
+        quartz_cron_expression: "0 0 6 ? * MON"
+        timezone_id: "America/Chicago"
+      tasks:
+        - task_name: run_medallion_and_forecast
+          notebook_task:
+            notebook_path: ./notebooks/run_medallion_pipeline.py
+          environment_key: serverless_env
+      environments:
+        - environment_key: serverless_env
+          spec:
+            client: "1"
+            dependencies:
+              - lightgbm>=4.3.0
+              - statsmodels>=0.14.0
+              - scikit-learn>=1.4.0
+              - pyyaml>=6.0
+
+targets:
+  dev:
+    mode: development
+    default: true

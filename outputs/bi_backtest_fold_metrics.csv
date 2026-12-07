@@ -1,0 +1,13 @@
+fold,cutoff_week,test_start_week,test_end_week,model,wape,bias
+1,84,85,92,seasonal_naive,0.5121,-0.019
+1,84,85,92,loglog_ols,0.102,0.009
+1,84,85,92,global_lightgbm,0.1602,0.101
+2,92,93,100,seasonal_naive,0.566,-0.0103
+2,92,93,100,loglog_ols,0.0944,0.0069
+2,92,93,100,global_lightgbm,0.1325,0.0568
+3,100,101,108,seasonal_naive,0.5194,-0.0625
+3,100,101,108,loglog_ols,0.0972,-0.0026
+3,100,101,108,global_lightgbm,0.1154,-0.013
+4,108,109,116,seasonal_naive,0.542,0.0733
+4,108,109,116,loglog_ols,0.0903,0.0163
+4,108,109,116,global_lightgbm,0.1152,0.0003

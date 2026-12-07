@@ -1,0 +1,21 @@
+{
+  "n_gold_rows": 5568,
+  "n_categories": 4,
+  "n_stores": 4,
+  "n_upcs": 12,
+  "mlflow_run_id": "c981ea6823bb4ba3b75dc4cc4e421d3b",
+  "backtest_mean_metrics": {
+    "global_lightgbm": {
+      "wape": 0.1308,
+      "bias": 0.0363
+    },
+    "loglog_ols": {
+      "wape": 0.096,
+      "bias": 0.0074
+    },
+    "seasonal_naive": {
+      "wape": 0.5349,
+      "bias": -0.0046
+    }
+  }
+}
